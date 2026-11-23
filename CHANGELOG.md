@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.0
+
+- Bank of Russia BIK directory as of 2026-11-22
+
 ## 0.9.0
 
 - Bank of Russia BIK directory as of 2026-11-15
